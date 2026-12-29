@@ -1,0 +1,155 @@
+{
+  "known_in_2015": {
+    "galaxies": 1745,
+    "pulsars": 167
+  },
+  "unknown_in_2015": 1010,
+  "what_happened_to_them_by_2023": {
+    "galaxy": 285,
+    "pulsar": 72,
+    "other": 22,
+    "unknown": 325,
+    "lost": 306
+  },
+  "methods": {
+    "curvature only": {
+      "known_sources_cross_check": {
+        "auc": 0.928,
+        "auc_95_range": [
+          0.903,
+          0.95
+        ],
+        "balanced_accuracy": 0.862,
+        "pulsars_found": 145,
+        "pulsars": 167,
+        "galaxies_called_pulsar": 253,
+        "galaxies": 1745
+      },
+      "identified_later": {
+        "auc": 0.853,
+        "auc_95_range": [
+          0.798,
+          0.905
+        ],
+        "balanced_accuracy": 0.755,
+        "pulsars_found": 43,
+        "pulsars": 72,
+        "galaxies_called_pulsar": 25,
+        "galaxies": 285
+      }
+    },
+    "curvature and variability": {
+      "known_sources_cross_check": {
+        "auc": 0.97,
+        "auc_95_range": [
+          0.953,
+          0.983
+        ],
+        "balanced_accuracy": 0.918,
+        "pulsars_found": 151,
+        "pulsars": 167,
+        "galaxies_called_pulsar": 118,
+        "galaxies": 1745
+      },
+      "identified_later": {
+        "auc": 0.845,
+        "auc_95_range": [
+          0.788,
+          0.894
+        ],
+        "balanced_accuracy": 0.765,
+        "pulsars_found": 48,
+        "pulsars": 72,
+        "galaxies_called_pulsar": 39,
+        "galaxies": 285
+      }
+    },
+    "logistic regression": {
+      "known_sources_cross_check": {
+        "auc": 0.981,
+        "auc_95_range": [
+          0.968,
+          0.992
+        ],
+        "balanced_accuracy": 0.948,
+        "pulsars_found": 156,
+        "pulsars": 167,
+        "galaxies_called_pulsar": 67,
+        "galaxies": 1745
+      },
+      "identified_later": {
+        "auc": 0.911,
+        "auc_95_range": [
+          0.876,
+          0.944
+        ],
+        "balanced_accuracy": 0.803,
+        "pulsars_found": 52,
+        "pulsars": 72,
+        "galaxies_called_pulsar": 33,
+        "galaxies": 285
+      }
+    },
+    "boosted trees": {
+      "known_sources_cross_check": {
+        "auc": 0.985,
+        "auc_95_range": [
+          0.973,
+          0.994
+        ],
+        "balanced_accuracy": 0.957,
+        "pulsars_found": 158,
+        "pulsars": 167,
+        "galaxies_called_pulsar": 56,
+        "galaxies": 1745
+      },
+      "identified_later": {
+        "auc": 0.936,
+        "auc_95_range": [
+          0.91,
+          0.96
+        ],
+        "balanced_accuracy": 0.84,
+        "pulsars_found": 56,
+        "pulsars": 72,
+        "galaxies_called_pulsar": 28,
+        "galaxies": 285
+      }
+    },
+    "boosted trees and sky latitude": {
+      "known_sources_cross_check": {
+        "auc": 0.989,
+        "auc_95_range": [
+          0.979,
+          0.996
+        ],
+        "balanced_accuracy": 0.963,
+        "pulsars_found": 159,
+        "pulsars": 167,
+        "galaxies_called_pulsar": 46,
+        "galaxies": 1745
+      },
+      "identified_later": {
+        "auc": 0.933,
+        "auc_95_range": [
+          0.906,
+          0.96
+        ],
+        "balanced_accuracy": 0.829,
+        "pulsars_found": 55,
+        "pulsars": 72,
+        "galaxies_called_pulsar": 30,
+        "galaxies": 285
+      }
+    }
+  },
+  "median_strength_sigma": {
+    "known": 9.5,
+    "identified_later": 6.0
+  },
+  "still_unknown_in_2023": {
+    "sources": 2563,
+    "score_above_0.9": 311,
+    "score_above_0.9_and_no_analysis_flag": 132
+  }
+}
