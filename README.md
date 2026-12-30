@@ -1,5 +1,7 @@
 # gamma-names
 
+![Sky map of 2,563 unidentified gamma-ray sources coloured by pulsar score](pictures/cover.webp)
+
 NASA's Fermi telescope has found thousands of gamma-ray sources. Most turn out to be active galaxies or pulsars, but about a third have no known identity. Can a model name them, and would it have been right?
 
 The test here uses history. The model learns only from the sources that already had a name in the 2015 catalogue. It is then scored on sources that were unknown in 2015 and were identified by astronomers before the 2023 catalogue.
